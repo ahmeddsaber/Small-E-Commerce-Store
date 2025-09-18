@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SmallE_CommerceStore.Infrastructure/1.0.0": {
+        "runtime": {
+          "SmallE_CommerceStore.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmallE_CommerceStore.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
