@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{84684BFB-9346-4049-9AF1-E0E41442279E}|SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj|d:\\all iti projects\\ecommerce withmyself\\smalle_commercestore\\smalle_commercestore.application\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84684BFB-9346-4049-9AF1-E0E41442279E}|SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj|solutionrelative:smalle_commercestore.application\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{41B2FBCA-C032-407B-8EE6-4C1F5CD351BA}|SmallE_CommerceStore.Infrastructure\\SmallE_CommerceStore.Infrastructure.csproj|d:\\all iti projects\\ecommerce withmyself\\smalle_commercestore\\smalle_commercestore.infrastructure\\genericorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{41B2FBCA-C032-407B-8EE6-4C1F5CD351BA}|SmallE_CommerceStore.Infrastructure\\SmallE_CommerceStore.Infrastructure.csproj|solutionrelative:smalle_commercestore.infrastructure\\genericorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -110,7 +114,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -118,7 +122,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\Services\\Service.cs",
+              "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\Services\\Service.cs",
+              "ToolTip": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\Services\\Service.cs",
+              "RelativeToolTip": "SmallE_CommerceStore.Application\\Services\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T23:49:23.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "IOrderItemRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\IOrderItemRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\IOrderItemRepository.cs",
@@ -126,12 +143,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\IOrderItemRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:56:02.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:56:02.862Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "GenericOrderItem.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericOrderItem.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericOrderItem.cs",
@@ -144,7 +160,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "IUserRepositoy.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\IUserRepositoy.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\IUserRepositoy.cs",
@@ -152,12 +168,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\IUserRepositoy.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:50:13.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:50:13.507Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "GenericUser.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericUser.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericUser.cs",
@@ -165,12 +180,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Infrastructure\\GenericUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:49:02.738Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:49:02.738Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "IOrderRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\IOrderRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\IOrderRepository.cs",
@@ -178,12 +192,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\IOrderRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:41:55.031Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:41:55.031Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "GenericOrder.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericOrder.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericOrder.cs",
@@ -191,12 +204,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Infrastructure\\GenericOrder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:40:02.659Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:40:02.659Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "IProductRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\IProductRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\IProductRepository.cs",
@@ -204,12 +216,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\IProductRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:37:25.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:37:25.343Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "GenericProduct.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericProduct.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericProduct.cs",
@@ -217,12 +228,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Infrastructure\\GenericProduct.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:35:19.387Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:35:19.387Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "ICatogeryRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\ICatogeryRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\ICatogeryRepository.cs",
@@ -230,25 +240,23 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\ICatogeryRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:22:09.667Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:22:09.667Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "SmallE_CommerceStore.Application",
+              "DocumentIndex": 14,
+              "Title": "SmallE_CommerceStore.Application.csproj",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj",
               "ToolTip": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj",
               "RelativeToolTip": "SmallE_CommerceStore.Application\\SmallE_CommerceStore.Application.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-18T22:21:29.24Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:21:29.24Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "GenericCatogery.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericCatogery.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericCatogery.cs",
@@ -256,12 +264,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Infrastructure\\GenericCatogery.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T22:17:19.624Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T22:17:19.624Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "IGenericRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Application\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Application\\IGenericRepository.cs",
@@ -269,12 +276,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Application\\IGenericRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T18:20:00.989Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T18:20:00.989Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "OrderItemConfiger.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\Data\\OrderItemConfiger.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\Data\\OrderItemConfiger.cs",
@@ -286,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "UserConfiger.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\Data\\UserConfiger.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\Data\\UserConfiger.cs",
@@ -298,7 +304,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "OrderConfiger.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\Data\\OrderConfiger.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\Data\\OrderConfiger.cs",
@@ -310,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "ProductConfiger.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\Data\\ProductConfiger.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\Data\\ProductConfiger.cs",
@@ -322,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "CatogeryConfiger.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\Data\\CatogeryConfiger.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\Data\\CatogeryConfiger.cs",
@@ -334,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Infrastructure\\GenericRepository.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Infrastructure\\GenericRepository.cs",
@@ -342,12 +348,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.Infrastructure\\GenericRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T17:41:36.169Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T17:41:36.169Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SetDBConext.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.DBContext\\AddContext\\SetDBConext.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.DBContext\\AddContext\\SetDBConext.cs",
@@ -355,12 +360,11 @@
               "RelativeToolTip": "SmallE_CommerceStore.DBContext\\AddContext\\SetDBConext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T17:16:37.503Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T17:16:37.503Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "User.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\User.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\User.cs",
@@ -372,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\OrderItem.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\OrderItem.cs",
@@ -384,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Order.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\Order.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\Order.cs",
@@ -396,7 +400,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "Product.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\Product.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\Product.cs",
@@ -408,7 +412,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "Catogery.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\Catogery.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\Catogery.cs",
@@ -420,7 +424,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "D:\\ALL ITI Projects\\ECommerce WithMySelf\\SmallE_CommerceStore\\SmallE_CommerceStore.Models\\BaseEntity.cs",
               "RelativeDocumentMoniker": "SmallE_CommerceStore.Models\\BaseEntity.cs",
